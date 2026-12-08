@@ -897,3 +897,22 @@ h3 {
 
 /* Analytics preferences */
 .analytics-choice{position:fixed;bottom:16px;right:16px;z-index:30;width:min(440px,calc(100% - 32px));padding:20px;background:var(--panel);color:var(--text);border:1px solid #52616b;box-shadow:0 6px 30px #0008}.analytics-choice[hidden]{display:none}.analytics-choice p{font-size:14px;line-height:1.5;margin:0 0 16px}.analytics-choice>div{display:flex;gap:12px}.analytics-choice button{flex:1;padding:10px 14px;font:600 13px Inter,sans-serif;background:var(--bg);color:var(--text);border:1px solid #65737c;cursor:pointer}.analytics-settings{border:0;padding:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* Connect visitors arriving from Puls Motors cards with the boat projects. */
+.boats-intro { width: min(100% - 48px, var(--max-width)); margin: 28px auto 0; display: grid; grid-template-columns: 220px minmax(0, 1fr); overflow: hidden; border: 1px solid #33404a; border-radius: var(--radius); background: var(--panel); }
+.boats-photo { display: block; min-height: 180px; }
+.boats-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.boats-copy { padding: 20px 26px; }
+.boats-copy .section-kicker { margin: 0 0 4px; font-size: .875rem; color: var(--orange); }
+.boats-copy h2 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.15; }
+.boats-copy > p:not(.section-kicker) { margin: 0 0 12px; max-width: 740px; color: var(--muted); font-size: 1rem; }
+.boats-link { color: var(--text); font-size: 1rem; font-weight: 600; text-underline-offset: 4px; text-decoration-color: var(--orange); }
+.boats-link:hover { color: var(--orange); }
+.boats-intro a:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
+.site-nav { flex-wrap: wrap; }
+@media (max-width: 620px) {
+  .boats-intro { width: min(100% - 28px, var(--max-width)); grid-template-columns: 1fr; margin-top: 18px; }
+  .boats-photo { min-height: 0; height: 150px; }
+  .boats-copy { padding: 20px; }
+  .site-nav { overflow-x: visible; row-gap: 10px; }
+}
